@@ -1,0 +1,175 @@
+@media only screen and (min-width: 200px) and (max-width: 575px) {
+
+
+    .navigation-one {
+        height: 6vh;
+    }
+
+    .logo img {
+        width: 100%;
+
+    }
+
+    .icons {
+       display: none;
+    }
+
+    .navigation-three {
+        display: none;
+    }
+
+    .category-images {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .three-letters {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .last-section img:first-child {
+        display: none;
+    }
+
+    .last-section img {
+        margin: 12px 0;
+    }
+
+    .last-section {
+        text-align: center;
+    }
+
+    .bg-clor {
+        height: 275px;
+        text-align: center;
+    }
+
+    .flex-input {
+        flex-direction: column;
+    }
+
+    .input-text {
+        padding: 26px;
+    }
+
+    .input-text p {
+        font-size: 0.7em; 
+    }
+
+    .input {
+       font-size: 0.7em;
+    }
+
+    .footer-clor {
+        height: 640px;
+    }
+
+    .main-footer {
+        flex-wrap: wrap;
+    }
+
+    .footer-text {
+        padding: 10px 0;
+    }
+
+    .divider {
+        text-align: center;
+    }
+
+     .container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+
+}
+
+
+@media only screen and (min-width: 576px) and (max-width: 1220px) {
+
+
+    .navigation-one {
+        height: 6vh;
+    }
+
+    .logo img {
+        width: 100%;
+    }
+
+    .navigation-three {
+        display: none;
+    }
+
+    .category-images {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .three-letters {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .last-section img:first-child {
+        display: none;
+    }
+
+    .last-section img {
+        margin: 12px 0;
+    }
+
+    .last-section {
+        text-align: center;
+    }
+
+    
+    .bg-clor {
+        height: 265px;
+        text-align: center;
+    }
+
+    .flex-input {
+        flex-direction: column;
+    }
+
+    .input-text {
+        padding: 40px;
+    }
+
+    .input-text p {
+        font-size: 0.8em; 
+    }
+
+    .footer-clor {
+        height: 540px;
+    }
+
+    .main-footer {
+        flex-wrap: wrap;
+    }
+
+    .footer-text {
+        padding: 10px 0;
+    }
+
+    .container {
+        flex-direction: column;
+    }
+
+}
+
+@media (max-width: 400px) {
+    .images img  {
+        height: 250px;
+    }
+}
+
+
+@media (max-width: 310px) {
+    .images img  {
+        height: 180px;
+    }
+}

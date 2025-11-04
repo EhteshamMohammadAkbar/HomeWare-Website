@@ -1,0 +1,314 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* navigation-bar */
+
+
+.navigation-one {
+    padding-top: 8px;
+    display: flex;
+    justify-content: center;
+    background-color: #b58738;
+    height: 6vh;
+}
+
+.nav-line {
+    color: white;
+    font-family: sans-serif;
+    text-align: center;
+    font-size: 0.7em;
+}
+
+.nav-line i {
+    padding-left: 10px;
+}
+
+.navigation-two {
+    max-width: 1280px;
+    display: flex;
+    justify-content: space-between;
+    margin: 10px;
+}
+
+.language select {
+    width: 100%;
+    border: none;
+    color: #313511;
+    padding: 20px 0;
+}
+
+.language select:hover {
+    color: #b58738;
+    transition: all 0.5s ease;
+}
+
+.logo img {
+    width: 100%;
+    padding-top: 5px;
+    padding-left: 50px;
+}
+
+.icons i {
+    color: #313511;
+    padding: 15px 20px;
+}
+
+.icons i:hover {
+    transform: scale(1.2);
+    transition: all 0.5s ease;
+}
+
+.navigation-three {
+    max-width: 1280px;
+    display: flex;
+    justify-content: center;
+    padding-top: 20px;
+    color: #313511;
+}
+
+.list ul {
+    width: 100%;
+    display: flex;
+    gap: 40px;
+    list-style: none;
+    font-size: 0.9em;
+    font-family: sans-serif;
+}
+
+.list li:hover {
+    color: #b58738;
+    transition: all 0.5s ease;
+}
+
+.live-style {
+    max-width: 1200px;
+}
+
+.heading {
+    width: 100%;
+    font-family: "Shocka Serif Light";
+    padding: 10px 0;
+    display: flex;
+    justify-content: center;
+}
+
+.heading h3 {
+    font-size: 2.2em;
+    margin: 15px 0;
+}
+
+.heading-two p {
+    text-align: center;
+    font-size: 1.1em;
+}
+
+.category {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+.category-images {
+    display: flex;
+    gap: 2%;
+    margin: 10px 0;
+}
+
+.category-images img {
+    box-shadow: 0 0 10px 2px #cebebe;
+}
+
+.category-images img:hover {
+    transform: scale(1.1);
+    transition: all 0.5s ease;
+}
+
+.btn {
+    flex-direction: column;
+}
+
+.three-letters {
+    display: flex;
+    justify-content: space-evenly;
+    text-align: center;
+    margin: 20px 0;
+    gap: 5px;
+}
+
+.star-icons {
+    color: #fec42d;
+}
+
+.letter h4 {
+    color: #313511;
+    margin: 5px 0;
+}
+
+.letter {
+    font-family: 'Times New Roman', Times, serif;
+    color: #0a0b01;
+    line-height: 1.2em;
+}
+
+
+.last-section {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.images img {
+    padding: 0 20px;
+}
+
+.images img:hover {
+    transform: scale(1.1);
+    transition: all 0.5s ease;
+}
+
+.link a {
+    display: flex;
+    justify-content: center;
+    margin: 30px 0;
+    color: #313511;
+}
+
+.link a:hover {
+    color: #b58738;
+}
+
+.input-type {
+    max-width: 1280px;
+}
+
+.bg-clor {
+    width: 100%;
+    background-color: #313511;
+    height: 225px;
+}
+
+.flex-input {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.input-text {
+    font-family: "Shocka Serif Light";
+    padding: 75px 0;
+    color: #b58738;
+}
+
+.input-text h2 {
+    font-size: 2.5em;
+}
+
+.input-text p {
+    font-family: sans-serif;
+    font-size: 13px;
+    letter-spacing: 1px;
+    line-height: 16px;
+}
+
+.input input {
+    flex-grow: 1;   
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #b58738;
+    color: #b58738;
+    font-size: 1.4em;
+}
+
+.input input:hover{
+    color: white;
+    border-color: white;
+    transition: all 0.8s ease;
+}
+
+.input input:focus{
+    outline: none;
+    color: #b58738;
+}
+
+.footer-clor {
+    background-color: #f0f0e5;
+    height: 380px;
+}
+
+.main-footer {
+    display: flex;
+    gap: 12%;
+    padding: 60px 0; 
+    font-size: 0.9em;
+}
+
+.footer-text p {
+    font-family: "Playfair Display", serif;
+    color: black;
+}
+
+.footer-text ul {
+    list-style: none;
+    color: #868686;
+}
+
+.footer-text li {
+    font-family: lato, sans-serif;
+    margin: 15px 0;
+}
+
+.footer-text li:hover{
+    color: #b58738;
+    transition: all 0.5s ease;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 40px;
+}
+
+.text {
+    font-size: 12px;
+    font-family: lato, sans-serif;
+    color: #868686;
+    line-height: 0.2em;
+}
+
+.border button {
+    padding: 10px;
+    border: 1px solid green;
+    background: transparent;
+    letter-spacing: 1px;
+}
+
+.border i {
+    color: green;
+    text-align: center;
+}
+
+.divider {
+    border-top: 1px solid #ccc;
+    margin: 10px 20px;
+}
+
+.divider h4 {
+    color: #b58738;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+.divider h4:hover{
+    color: #313511;
+    transition: all 1s ease;
+}
+
+
